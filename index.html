@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · Ledger Portfolio Tracker Web3</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="full">
+  <div class="privacy-wrap">
+    <header class="topbar">
+      <div class="brand">
+        <img src="icons/ledger-logo.svg" alt="Ledger Portfolio Tracker Web3" width="30" height="30" />
+        <div class="brand-text">
+          <span class="name">Privacy Policy</span>
+          <span class="sub">Ledger Portfolio Tracker Web3</span>
+        </div>
+      </div>
+      <div class="spacer"></div>
+      <span class="readonly-pill">read-only</span>
+    </header>
+
+    <h1 class="privacy-title">Ledger Portfolio Tracker Web3 — Privacy Policy</h1>
+    <div class="privacy-date">Effective July 4, 2026</div>
+
+    <div class="privacy-hl">
+      <b>Short version:</b> this extension collects nothing, has no accounts and
+      no analytics, and stores your data only on your device. Its own network
+      traffic is read-only requests to public blockchain explorers. One optional
+      button opens a companion web dashboard (portfoliotrackerweb3.online) — see
+      “Optional web dashboard” below for exactly what that shares.
+    </div>
+
+    <h2>What the extension does</h2>
+    <p>Ledger Portfolio Tracker Web3 displays the balances of public EVM wallet
+    addresses you add, using the public <b>Blockscout</b> explorer APIs for
+    Ethereum, Arbitrum, Optimism, Base and Polygon. It is 100% read-only: it
+    cannot sign, send, approve or move anything.</p>
+
+    <h2>Data stored on your device</h2>
+    <ul>
+      <li><b>Wallet addresses and labels</b> you add — stored locally via the
+        browser's extension storage.</li>
+      <li><b>Cached balance snapshots</b> — so the dashboard opens instantly.</li>
+      <li><b>UI preferences</b> (selected chain tab, whether onboarding was shown).</li>
+    </ul>
+    <p>This data never leaves your device and can be erased at any time from
+    Settings → Data → Erase all, or by removing the extension.</p>
+
+    <h2>Data sent over the network</h2>
+    <p>When you view a portfolio, the extension sends the wallet address to the
+    public Blockscout explorer of each chain (the same request your browser
+    would make if you opened the explorer website). No cookies, identifiers or
+    other data accompany these requests. The explorers' own privacy policies
+    apply to their processing.</p>
+
+    <h2>Optional web dashboard</h2>
+    <p>The popup has an <b>“Open full dashboard”</b> button. When you click it,
+    the extension opens a companion web page at <b>portfoliotrackerweb3.online</b> in a new
+    tab and passes the public addresses and labels you saved, encoded in the
+    URL <b>fragment</b> (the part after <code>#</code>). Browsers do not send URL
+    fragments to servers, so your address list is read only by the page's own
+    code in your browser — it is not transmitted to, or logged by, the
+    portfoliotrackerweb3.online server.</p>
+    <p>The web dashboard is itself read-only and keyless. It shows the same
+    Blockscout balance data and additionally loads a general crypto-markets
+    table from the public <b>CoinGecko</b> API (prices and 24h changes only — no
+    address or personal data is sent to CoinGecko). Using the dashboard is
+    entirely optional; if you never press the button, nothing is opened and no
+    request to portfoliotrackerweb3.online or CoinGecko is ever made.</p>
+
+    <h2>What we never collect or ask for</h2>
+    <ul>
+      <li>Private keys, recovery phrases, PINs or passwords — <b>never</b>.</li>
+      <li>Connection to your Ledger device — the extension has no such capability.</li>
+      <li>Analytics, telemetry, browsing history or personal information.</li>
+    </ul>
+    <p>If anything inside this extension ever appears to ask for a secret, it did
+    not come from us — close it and report it. Legitimate read-only viewers never
+    need secrets.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><b>storage</b> — save your wallet list and cache locally.</li>
+      <li><b>Blockscout hosts</b> — fetch public balance data for the five chains.</li>
+    </ul>
+
+    <h2>Affiliation</h2>
+    <p>This is an independent, unofficial tool. It is not affiliated with,
+    endorsed by, or connected to Ledger SAS. "Ledger" is a trademark of its
+    respective owner and is used only to describe compatibility.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy ever changes, the updated version ships with the extension
+    update and this page's effective date changes.</p>
+
+    <footer class="footer">Read-only · keyless · local-only data</footer>
+  </div>
+</body>
+</html>
